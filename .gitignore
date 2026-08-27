@@ -20,6 +20,9 @@ Desktop.ini
 !.env.example
 *.log
 
+# 调研报告使用 Markdown 发布，Word 源文件仅保留在本地。
+/ResearchReport/*.docx
+
 # Release 本地资产：ZIP 上传到 GitHub Release，解压目录不进入 Git 历史。
 /fengmap-semantic-sample-dataset-v1.0/
 /fengmap-semantic-sample-dataset-v1.0.zip
